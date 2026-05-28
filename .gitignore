@@ -1,0 +1,4 @@
+.env
+storage/cache/*
+storage/sessions/*
+!.gitkeep
